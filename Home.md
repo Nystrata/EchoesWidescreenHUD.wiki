@@ -57,7 +57,7 @@ You'll now have a new file called GGuiSys-pak.txt and a new folder called GGuiSy
 * In the folder from with GGuiSys-pak.txt and GGuiSys-pak, 
   in a CMD window, run
   ```
-  - PakTool -ra mp2 GGuiSys
+  PakTool -ra mp2 GGuiSys
   ```
 The old GGuiSys.pak should now be overwritten with your changes.
 
