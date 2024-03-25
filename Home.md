@@ -1,0 +1,64 @@
+# Widescreen HUD Mod for Metroid Prime 2: Echoes (GameCube)
+
+FRME files sets the layouts of GUI elements, such as visor widgets and some menu layouts.
+
+## Tools
+  - [xchellx/three.js](https://github.com/xchellx/three.js)  
+  A modified three.js editor that can read and display FRME from Metroid Prime 2.
+  - [Dolphin Emulator](https://dolphin-emu.org/) ([Download](https://dolphin-emu.org/download/))  
+  For extracting and building game ISOs  
+  [AxioDL/nod](https://github.com/AxioDL/nod/) can be used for this purpose instead.  
+  - [pupperuki/PakTool](https://github.com/pupperuki/PakTool) ([Download](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime_(GC)#16:9_HUD_Mod)) (Included inside the 16:9 HUD Mod package for Metroid Prime 1)  
+  For extracting PAK files from Metroid Prime games.
+
+## Known Files in 
+- G2ME01
+  - GGuiSys.pak
+    - eef43aa1.FRME 
+      - Combat Visor, Dark Visor, Echo Visor
+    - e6f37215.FRME
+      - Helmet overlay
+    - f7ec0850.FRME 
+      - Scan Visor
+    - 88738d60.FRME
+      - Morph Ball HUD
+> [!TIP]
+> To search for files, I tend to extract the PAK and then search through them with `grep`.  
+> For example, to search for the FRME likely related to Morph Ball, I'd run `grep -r bomb` and it shows me 88738d60.FRME  
+> ```sh
+> $ grep -r bomb
+> grep: 88738d60.FRME: binary file matches
+> ```
+
+## Extracting FRME from PAK
+- Use Dolphin to copy GGuiSys.pak from the game's file system into an empty folder.  
+  If you're interested in the Main Menu screen, you'll want to do this procedure with NoARAM.pak instead of GGuiSys.pak.
+- Copy PakTool.exe and zlib1.dll from the [16:9 HUD Mod](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime_(GC)#16:9_HUD_Mod) into that folder.
+- In a CMD window, run these commands to unpack the PAK and create a list file:  
+    ```
+    PakTool GGuiSys.pak
+    PakTool -d GGuiSys.pak
+    ```
+
+You'll now have a new file called GGuiSys-pak.txt and a new folder called GGuiSys-pak with the relevant FRME, CMDL, TXTR, etc. files.
+    
+## Viewing and Editing FRME files
+* Download and extract [xchellx/three.js](https://github.com/xchellx/three.js), then run editor.bat  
+  You'll need to install [m3ng9i/ran](https://github.com/m3ng9i/ran) before you can use editor.bat
+* Visit `http://127.0.0.1:8080/editor/` in Chrome of Firefox
+* File -> Import, and then select the FRME file you wish to view
+* When all of the models load, you can now select them by clicking on them directly in the view port or by selecting their name in the Scene tab of the right sidebar
+* You can also edit the position, rotation, scaling, etc in the Object tab of the Scene sidebar
+* To export the edited hex, Edit -> Get Basis and Translation
+  A window will appear with the relevant hex data text that you can now edit into the FRME file with a hex-editor.  
+  You can find info about the FRME file format at [FRME (File Format) - Retro Modding Wiki.htm](https://wiki.axiodl.com/w/FRME_(File_Format)).
+
+## Rebuilding PAK from Extracted files
+* In the folder from with GGuiSys-pak.txt and GGuiSys-pak, 
+  in a CMD window, run
+  ```
+  - PakTool -ra mp2 GGuiSys
+  ```
+The old GGuiSys.pak should now be overwritten with your changes.
+
+You can use a tool to rebuild/edit the ISO with your new PAK, such as GCRebuilder.
