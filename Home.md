@@ -10,6 +10,7 @@ FRME files sets the layouts of GUI elements, such as visor widgets and some menu
   [AxioDL/nod](https://github.com/AxioDL/nod/) can be used for this purpose instead.  
   - [pupperuki/PakTool](https://github.com/pupperuki/PakTool) ([Included inside the 16:9 HUD Mod package for Metroid Prime 1](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime_(GC)#16:9_HUD_Mod))  
   For extracting PAK files from Metroid Prime games.
+  - A Hex editor 
 
 ## Known Files in 
 - G2ME01
@@ -22,13 +23,6 @@ FRME files sets the layouts of GUI elements, such as visor widgets and some menu
       - Scan Visor
     - 88738d60.FRME
       - Morph Ball HUD
-> [!TIP]
-> To search for files, I tend to extract the PAK and then search through them with `grep`.  
-> For example, to search for the FRME likely related to Morph Ball, I'd run `grep -r bomb` and it shows me 88738d60.FRME  
-> ```sh
-> $ grep -r bomb
-> grep: 88738d60.FRME: binary file matches
-> ```
 
 ## Extracting FRME from PAK
 The following instructions are for Windows. If you're using macOS or a Linux OS, you already know what you signed up for.
@@ -54,6 +48,14 @@ You'll now have a new file called GGuiSys-pak.txt and a new folder called GGuiSy
 * To export the edited hex, Edit -> Get Basis and Translation
   A window will appear with the relevant hex data text that you can now edit into the FRME file with a hex-editor.  
   You can find info about the FRME file format at [FRME (File Format) - Retro Modding Wiki.htm](https://wiki.axiodl.com/w/FRME_(File_Format)).
+
+> [!TIP]
+> To search for files, I tend to extract the PAK and then search through them with `grep`.  
+> For example, to search for the FRME likely related to Morph Ball, I'd run `grep -r bomb` and it shows me 88738d60.FRME  
+> ```sh
+> $ grep -r bomb
+> grep: 88738d60.FRME: binary file matches
+> ```
 
 ## Rebuilding PAK from Extracted files
 * In the folder from with GGuiSys-pak.txt and GGuiSys-pak, 
