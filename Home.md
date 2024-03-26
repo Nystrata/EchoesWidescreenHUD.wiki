@@ -33,8 +33,10 @@ The following instructions are for Windows. If you're using macOS or a Linux OS,
 - In a CMD window, run these commands to unpack the PAK and create a list file:  
     ```
     PakTool GGuiSys.pak
-    PakTool -d GGuiSys.pak
+    ```  
     ```
+    PakTool -d GGuiSys.pak
+    ```  
 
 You'll now have a new file called GGuiSys-pak.txt and a new folder called GGuiSys-pak with the relevant FRME, CMDL, TXTR, etc. files.
     
@@ -59,10 +61,10 @@ You'll now have a new file called GGuiSys-pak.txt and a new folder called GGuiSy
 
 ## Rebuilding PAK from Extracted files
 * In the folder from with GGuiSys-pak.txt and GGuiSys-pak, 
-  in a CMD window, run
+  in a CMD window, run  
   ```
   PakTool -ra mp2 GGuiSys
-  ```
+  ```  
 The old GGuiSys.pak should now be overwritten with your changes.
 
 You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](https://github.com/AxioDL/nod/) or GCRebuilder.
