@@ -16,4 +16,4 @@ These screenshots uses parts of [Metroid Prime Trilogy - HD Interface Textures](
 ![EchoVisor](https://github.com/Nystrata/EchoesWidescreenHUD/assets/15365192/f43bfee0-e822-4458-99fe-5e209413f6cb)
 
 ### Morph Ball
-![MorphBall](https://github.com/Nystrata/EchoesWidescreenHUD/assets/15365192/c0648f0e-2291-4600-a01c-c4adb4a42457)
+![Morph Ball](https://github.com/Nystrata/EchoesWidescreenHUD/assets/15365192/6748d54e-0458-45e1-b169-e1ef6963c923)
