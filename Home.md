@@ -8,8 +8,10 @@ FRME files sets the layouts of GUI elements, such as visor widgets and some menu
   - [Dolphin Emulator](https://dolphin-emu.org/) ([Download](https://dolphin-emu.org/download/))  
   For extracting and building game ISOs  
   [AxioDL/nod](https://github.com/AxioDL/nod/) can be used for this purpose instead.  
-  - [pupperuki/PakTool](https://github.com/pupperuki/PakTool) ([Included inside the 16:9 HUD Mod package for Metroid Prime 1](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime_(GC)#16:9_HUD_Mod))  
+  - [pupperuki/PakTool](https://github.com/pupperuki/PakTool) (Included inside the [16:9 HUD Mod package for Metroid Prime](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime_(GC)#16:9_HUD_Mod))  
   For extracting PAK files from Metroid Prime games.
+  - [AxioDL/PrimeWorldEditor](https://github.com/AxioDL/PrimeWorldEditor)  
+    Does lots of things, but for our case, it's useful for the included Tweak editor.
   - A Hex editor 
 
 ## Known Files in 
