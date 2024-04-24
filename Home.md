@@ -61,7 +61,7 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 | 5ba5589a.FRME | Pause Menu
 | 834e8fa4.FRME | Map Screen
 | 88738d60.FRME | Morph Ball HUD (Exactly the same as in G2MP01 (PAL))
-| e6f37215.FRME | Helmet overlay
+| e6f37215.FRME | Helmet overlay (Exactly the same as in G2MP01 (PAL))
 | eef43aa1.FRME | Combat Visor, Dark Visor, Echo Visor
 | f7ec0850.FRME | Scan Visor
 | 82468e9f.FRME | **?** Popup/Alert Window, maybe
@@ -83,7 +83,7 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 | baf48d93.FRME | Map Screen
 | d9d58fa5.FRME | Scan Visor
 | e0bca226.FRME | Pause Menu
-| e6f37215.FRME | Helmet Overlay
+| e6f37215.FRME | Helmet Overlay (Exactly the same as G2ME01 (NTSC))
 | 82468e9f.FRME | **?** Popup/Alert Window, maybe
 | 977252cf.FRME | **?** Popup/Alert Window, maybe
 | d03cf057.FRME | **?** Popup/Alert Window, maybe
