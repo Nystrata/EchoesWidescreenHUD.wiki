@@ -1,4 +1,4 @@
-These screenshots uses parts of [Metroid Prime Trilogy - HD Interface Textures](https://forums.dolphin-emu.org/Thread-metroid-prime-trilogy-hd-interface-textures-v-1-7-may-01-2021) for HD GUI assets.
+These screenshots use parts of [Metroid Prime Trilogy - HD Interface Textures](https://forums.dolphin-emu.org/Thread-metroid-prime-trilogy-hd-interface-textures-v-1-7-may-01-2021) for HD GUI assets.
 
 ### Sample
 ![Sample](https://github.com/Nystrata/EchoesWidescreenHUD/assets/15365192/7e57fb19-1ead-4475-9fae-c6439fa0877c)
