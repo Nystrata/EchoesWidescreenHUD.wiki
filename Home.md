@@ -14,18 +14,6 @@ FRME files sets the layouts of GUI elements, such as visor widgets and some menu
     Does lots of things, but for our case, it's useful for the included Tweak editor.
   - A Hex editor 
 
-## Known Files in 
-- G2ME01
-  - GGuiSys.pak
-    - eef43aa1.FRME 
-      - Combat Visor, Dark Visor, Echo Visor
-    - e6f37215.FRME
-      - Helmet overlay
-    - f7ec0850.FRME 
-      - Scan Visor
-    - 88738d60.FRME
-      - Morph Ball HUD
-
 ## Extracting FRME from PAK
 The following instructions are for Windows. If you're using macOS or a Linux OS, you already know what you signed up for.
 
@@ -41,14 +29,6 @@ The following instructions are for Windows. If you're using macOS or a Linux OS,
     ```  
 
 You'll now have a new file called GGuiSys-pak.txt and a new folder called GGuiSys-pak with the relevant FRME, CMDL, TXTR, etc. files.
-
-> [!TIP]
-> To search for files, I tend to extract the PAK and then search through them with `grep`.  
-> For example, to search for the FRME likely related to Morph Ball, I'd run `grep -r bomb` and it shows me 88738d60.FRME  
-> ```sh
-> $ grep -r bomb
-> grep: 88738d60.FRME: binary file matches
-> ```    
 
 ## Viewing and Editing FRME files
 * Download and extract [xchellx/three.js](https://github.com/xchellx/three.js), then run editor.bat  
@@ -70,3 +50,53 @@ You'll now have a new file called GGuiSys-pak.txt and a new folder called GGuiSy
 The old GGuiSys.pak should now be overwritten with your changes.
 
 You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](https://github.com/AxioDL/nod/) or GCRebuilder.
+
+
+## Known Files
+### GGuiSys.pak in G2ME01 (NTSC)
+| File          | Comments      |
+|---------------|---------------|
+| 16db2ff9.FRME |  
+| 5ba5589a.FRME | 
+| 82468e9f.FRME | 
+| 834e8fa4.FRME | 
+| 84f05cd4.FRME | 
+| 88738d60.FRME | Morph Ball HUD
+| 9962a6f9.FRME | 
+| b1ef98f1.FRME | 
+| ba8b6bb6.FRME | 
+| d03cf057.FRME | 
+| d4540f2a.FRME | 
+| d9c941c9.FRME | 
+| e6f37215.FRME | Helmet overlay
+| ec2e235d.FRME | 
+| eef43aa1.FRME | Combat Visor, Dark Visor, Echo Visor
+| f7ec0850.FRME | Scan Visor
+
+### GGuiSys.pak in G2MP01 (PAL)
+| File          | Comments      |
+|---------------|---------------|
+| 16db2ff9.FRME | 
+| 82468e9f.FRME | 
+| 88738d60.FRME | 
+| 96bc9b7d.FRME | 
+| 977252cf.FRME | 
+| 9962a6f9.FRME | 
+| b1ef98f1.FRME | 
+| b5cf0c19.FRME | Combat Visor, Dark Visor, Echo Visor
+| ba8b6bb6.FRME | 
+| baf48d93.FRME | 
+| d03cf057.FRME | 
+| d9c941c9.FRME | 
+| d9d58fa5.FRME | 
+| e0bca226.FRME | 
+| e6f37215.FRME | 
+| ec2e235d.FRME | 
+
+> [!TIP]
+> To search for files, I tend to extract the PAK and then search through them with `grep`.  
+> For example, to search for the FRME likely related to Morph Ball, I'd run `grep -r bomb` and it shows me 88738d60.FRME  
+> ```sh
+> $ grep -r bomb
+> grep: 88738d60.FRME: binary file matches
+> ```    
