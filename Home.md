@@ -56,39 +56,30 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 
 ## Known Files
 ### GGuiSys.pak
-| G2ME01 (NTSC)                     | G2ME01 (NTSC) | G2MP01 (PAL)                      | G2MP01 (PAL)  | Identical in both versions |
-|-----------------------------------|---------------|-----------------------------------|---------------|----------------------------|
-| **FRME_DarkVisorMask.FRME**       | ec2e235d.FRME | **FRME_DarkVisorMask.FRME**       | ec2e235d.FRME | **Yes**                    |
-| **FRME_GenericMenu_0.FRME**       | 9962a6f9.FRME | **FRME_GenericMenu_0.FRME**       | 9962a6f9.FRME | **Yes**                    |
-| **FRME_Helmet.FRME**              | e6f37215.FRME | **FRME_Helmet.FRME**              | e6f37215.FRME | **Yes**                    |
-| **FRME_HudMessage.FRME**          | d9c941c9.FRME | **FRME_HudMessage.FRME**          | d9c941c9.FRME | **Yes**                    |
-| **FRME_HudMessage2.FRME**         | d03cf057.FRME | **FRME_HudMessage2.FRME**         | d03cf057.FRME | **Yes**                    |
-| **FRME_HudMessage4.FRME**         | 82468e9f.FRME | **FRME_HudMessage4.FRME**         | 82468e9f.FRME |                            |
-| **FRME_LogBook.FRME**             | 5ba5589a.FRME | **FRME_LogBook_0.FRME**           | e0bca226.FRME |                            |
-| **FRME_MapScreen_0.FRME**         | 834e8fa4.FRME | **FRME_MapScreen_1.FRME**         | baf48d93.FRME |                            |
-| **FRME_MapScreenBackground.FRME** | ba8b6bb6.FRME | **FRME_MapScreenBackground.FRME** | ba8b6bb6.FRME | **Yes**                    |
-| **FRME_MsgScreen_0.FRME**         | d4540f2a.FRME | **FRME_MsgScreen_1.FRME**         | 977252cf.FRME |                            |
-| **FRME_QuitScreen1.FRME**         | 84f05cd4.FRME | **FRME_QuitScreen1_0.FRME**       | 96bc9b7d.FRME |                            |
-| **FRME_QuitScreen2.FRME**         | b1ef98f1.FRME | **FRME_QuitScreen2.FRME**         | b1ef98f1.FRME |                            |
-| **FRME_QuitScreen4.FRME**         | 16db2ff9.FRME | **FRME_QuitScreen4.FRME**         | 16db2ff9.FRME | **Yes**                    |
-| **FRME_SamusHud1Ball.FRME**       | 88738d60.FRME | **FRME_SamusHud1Ball.FRME**       | 88738d60.FRME | **Yes**                    |
-| **FRME_SamusHud1Combat.FRME**     | eef43aa1.FRME | **FRME_SamusHud1Combat_0.FRME**   | b5cf0c19.FRME |                            |
-| **FRME_ScanHudFlat_0.FRME**       | f7ec0850.FRME | **FRME_ScanHudFlat_1.FRME**       | d9d58fa5.FRME |                            |
+| G2ME01 (NTSC)                     | G2ME01 (NTSC)   | G2MP01 (PAL)                      | G2MP01 (PAL)    | Identical in both versions |
+|-----------------------------------|-----------------|-----------------------------------|-----------------|----------------------------|
+| **FRME_DarkVisorMask.FRME**       | `ec2e235d.FRME` | **FRME_DarkVisorMask.FRME**       | `ec2e235d.FRME` | **Yes**                    |
+| **FRME_GenericMenu_0.FRME**       | `9962a6f9.FRME` | **FRME_GenericMenu_0.FRME**       | `9962a6f9.FRME` | **Yes**                    |
+| **FRME_Helmet.FRME**              | `e6f37215.FRME` | **FRME_Helmet.FRME**              | `e6f37215.FRME` | **Yes**                    |
+| **FRME_HudMessage.FRME**          | `d9c941c9.FRME` | **FRME_HudMessage.FRME**          | `d9c941c9.FRME` | **Yes**                    |
+| **FRME_HudMessage2.FRME**         | `d03cf057.FRME` | **FRME_HudMessage2.FRME**         | `d03cf057.FRME` | **Yes**                    |
+| **FRME_HudMessage4.FRME**         | `82468e9f.FRME` | **FRME_HudMessage4.FRME**         | `82468e9f.FRME` |                            |
+| **FRME_LogBook.FRME**             | `5ba5589a.FRME` | **FRME_LogBook_0.FRME**           | `e0bca226.FRME` |                            |
+| **FRME_MapScreen_0.FRME**         | `834e8fa4.FRME` | **FRME_MapScreen_1.FRME**         | `baf48d93.FRME` |                            |
+| **FRME_MapScreenBackground.FRME** | `ba8b6bb6.FRME` | **FRME_MapScreenBackground.FRME** | `ba8b6bb6.FRME` | **Yes**                    |
+| **FRME_MsgScreen_0.FRME**         | `d4540f2a.FRME` | **FRME_MsgScreen_1.FRME**         | `977252cf.FRME` |                            |
+| **FRME_QuitScreen1.FRME**         | `84f05cd4.FRME` | **FRME_QuitScreen1_0.FRME**       | `96bc9b7d.FRME` |                            |
+| **FRME_QuitScreen2.FRME**         | `b1ef98f1.FRME` | **FRME_QuitScreen2.FRME**         | `b1ef98f1.FRME` |                            |
+| **FRME_QuitScreen4.FRME**         | `16db2ff9.FRME` | **FRME_QuitScreen4.FRME**         | `16db2ff9.FRME` | **Yes**                    |
+| **FRME_SamusHud1Ball.FRME**       | `88738d60.FRME` | **FRME_SamusHud1Ball.FRME**       | `88738d60.FRME` | **Yes**                    |
+| **FRME_SamusHud1Combat.FRME**     | `eef43aa1.FRME` | **FRME_SamusHud1Combat_0.FRME**   | `b5cf0c19.FRME` |                            | 
+| **FRME_ScanHudFlat_0.FRME**       | `f7ec0850.FRME` | **FRME_ScanHudFlat_1.FRME**       | `d9d58fa5.FRME` |                            |
 
+> [!NOTE]  
+> `FRME_SamusHud1Combat.FRME` and `FRME_SamusHud1Combat_0.FRME` have data for Combat Visor, Dark Visor, and Echo Visor.
 
 
 
 ### Standard.ntwk (Tweaks) in G2ME01 (NTSC)
 * **TweakGui: Misc: Unknown** (BallViewportYReduction)  
   ![image](https://github.com/Nystrata/EchoesWidescreenHUD/assets/15365192/3a9720e6-e9a7-45ae-bf6a-a37c527ba21b)
-
-  
-
-
-> [!TIP]
-> To search for files, I tend to extract the PAK and then search through them with `grep`.  
-> For example, to search for the FRME likely related to Morph Ball, I'd run `grep -r bomb` and it shows me 88738d60.FRME  
-> ```sh
-> $ grep -r bomb
-> grep: 88738d60.FRME: binary file matches
-> ```    
