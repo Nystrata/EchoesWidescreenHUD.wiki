@@ -57,7 +57,7 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 | File          | Comments      |
 |---------------|---------------|
 | 5ba5589a.FRME | Pause Menu
-| 834e8fa4.FRME | Map Screen, maybe
+| 834e8fa4.FRME | Map Screen
 | 88738d60.FRME | Morph Ball HUD
 | e6f37215.FRME | Helmet overlay
 | eef43aa1.FRME | Combat Visor, Dark Visor, Echo Visor
@@ -76,22 +76,22 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 ### GGuiSys.pak in G2MP01 (PAL)
 | File          | Comments      |
 |---------------|---------------|
-| 16db2ff9.FRME | 
-| 82468e9f.FRME | 
-| 88738d60.FRME | 
-| 96bc9b7d.FRME | 
-| 977252cf.FRME | 
-| 9962a6f9.FRME | 
-| b1ef98f1.FRME | 
+| 88738d60.FRME | Morph Ball HUD
 | b5cf0c19.FRME | Combat Visor, Dark Visor, Echo Visor
-| ba8b6bb6.FRME | 
-| baf48d93.FRME | 
-| d03cf057.FRME | 
-| d9c941c9.FRME | 
-| d9d58fa5.FRME | 
-| e0bca226.FRME | 
-| e6f37215.FRME | 
-| ec2e235d.FRME | 
+| baf48d93.FRME | Map Screen
+| d9d58fa5.FRME | Scan Visor
+| e0bca226.FRME | Pause Menu
+| e6f37215.FRME | Helmet Overlay
+| 82468e9f.FRME | **?** Popup/Alert Window, maybe
+| 977252cf.FRME | **?** Popup/Alert Window, maybe
+| d03cf057.FRME | **?** Popup/Alert Window, maybe
+| d9c941c9.FRME | **?** Popup/Alert Window, maybe
+| ec2e235d.FRME | **?** Dark Visor Mask, maybe
+| 16db2ff9.FRME | **?**
+| 96bc9b7d.FRME | **?**
+| 9962a6f9.FRME | **?**
+| b1ef98f1.FRME | **?**
+| ba8b6bb6.FRME | **?**
 
 > [!TIP]
 > To search for files, I tend to extract the PAK and then search through them with `grep`.  
