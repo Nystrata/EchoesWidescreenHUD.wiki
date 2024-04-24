@@ -20,7 +20,7 @@ FRME files sets the layouts of GUI elements, such as visor widgets and some menu
 The following instructions are for Windows. If you're using macOS or a Linux OS, you already know what you signed up for.
 
 - Use Dolphin to copy GGuiSys.pak from the game's file system into an empty folder.  
-  If you're interested in the Main Menu screen, you'll want to do this procedure with NoARAM.pak instead of GGuiSys.pak.
+  If you're interested in the Multiplayer UI data, you'll want to do this procedure with NoARAM.pak instead of GGuiSys.pak.
 - Copy PakTool.exe and zlib1.dll from the [16:9 HUD Mod](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime_(GC)#16:9_HUD_Mod) into that folder.
 - In a CMD window, run these commands to unpack the PAK and create a list file:  
     ```
