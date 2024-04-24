@@ -56,22 +56,22 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 ### GGuiSys.pak in G2ME01 (NTSC)
 | File          | Comments      |
 |---------------|---------------|
-| 16db2ff9.FRME |  
-| 5ba5589a.FRME | 
-| 82468e9f.FRME | 
-| 834e8fa4.FRME | 
-| 84f05cd4.FRME | 
+| 5ba5589a.FRME | Pause Menu
+| 834e8fa4.FRME | Map Screen, maybe
 | 88738d60.FRME | Morph Ball HUD
-| 9962a6f9.FRME | 
-| b1ef98f1.FRME | 
-| ba8b6bb6.FRME | 
-| d03cf057.FRME | 
-| d4540f2a.FRME | 
-| d9c941c9.FRME | 
 | e6f37215.FRME | Helmet overlay
-| ec2e235d.FRME | 
 | eef43aa1.FRME | Combat Visor, Dark Visor, Echo Visor
 | f7ec0850.FRME | Scan Visor
+| 82468e9f.FRME | **?** Popup/Alert Window, maybe
+| d03cf057.FRME | **?** Popup/Alert Window, maybe
+| d4540f2a.FRME | **?** Popup/Alert Window, maybe
+| d9c941c9.FRME | **?** Popup/Alert Window, maybe
+| ec2e235d.FRME | **?** Dark Visor Mask, maybe
+| 16db2ff9.FRME | **?**
+| 84f05cd4.FRME | **?**
+| 9962a6f9.FRME | **?**
+| b1ef98f1.FRME | **?**
+| ba8b6bb6.FRME | **?**
 
 ### GGuiSys.pak in G2MP01 (PAL)
 | File          | Comments      |
