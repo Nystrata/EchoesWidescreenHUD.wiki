@@ -60,7 +60,7 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 |---------------|---------------|
 | 5ba5589a.FRME | Pause Menu
 | 834e8fa4.FRME | Map Screen
-| 88738d60.FRME | Morph Ball HUD
+| 88738d60.FRME | Morph Ball HUD (Exactly the same as in G2MP01 (PAL))
 | e6f37215.FRME | Helmet overlay
 | eef43aa1.FRME | Combat Visor, Dark Visor, Echo Visor
 | f7ec0850.FRME | Scan Visor
@@ -78,7 +78,7 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 ### GGuiSys.pak in G2MP01 (PAL)
 | File          | Comments      |
 |---------------|---------------|
-| 88738d60.FRME | Morph Ball HUD
+| 88738d60.FRME | Morph Ball HUD (Exactly the same as G2ME01 (NTSC))
 | b5cf0c19.FRME | Combat Visor, Dark Visor, Echo Visor
 | baf48d93.FRME | Map Screen
 | d9d58fa5.FRME | Scan Visor
