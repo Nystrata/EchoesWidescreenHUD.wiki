@@ -1,3 +1,5 @@
+This page is mostly just my loose collection of notes.
+
 # Widescreen HUD Mod for Metroid Prime 2: Echoes (GameCube)
 
 FRME files sets the layouts of GUI elements, such as visor widgets and some menu layouts.
