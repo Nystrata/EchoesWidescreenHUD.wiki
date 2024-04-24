@@ -51,7 +51,7 @@ You'll now have a new file called GGuiSys-pak.txt and a new folder called GGuiSy
   ```  
 The old GGuiSys.pak should now be overwritten with your changes.
 
-You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](https://github.com/AxioDL/nod/) or GCRebuilder.
+You can use Dolphin or a tool (such as [NODTool](https://github.com/AxioDL/nod/) or GCRebuilder) to rebuild/edit the ISO with your new PAK.
 
 
 ## Known Files
