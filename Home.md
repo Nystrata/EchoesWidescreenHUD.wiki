@@ -56,7 +56,7 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 
 ## Known Files
 ### GGuiSys.pak
-| G2ME01 (NTSC)                     | G2ME01 (NTSC) | G2ME01 (NTSC    )                 | G2MP01 (PAL)  | Identical in both versions |
+| G2ME01 (NTSC)                     | G2ME01 (NTSC) | G2MP01 (PAL)                      | G2MP01 (PAL)  | Identical in both versions |
 |-----------------------------------|---------------|-----------------------------------|---------------|----------------------------|
 | **FRME_DarkVisorMask.FRME**       | ec2e235d.FRME | **FRME_DarkVisorMask.FRME**       | ec2e235d.FRME | **Yes**                    |
 | **FRME_GenericMenu_0.FRME**       | 9962a6f9.FRME | **FRME_GenericMenu_0.FRME**       | 9962a6f9.FRME | **Yes**                    |
