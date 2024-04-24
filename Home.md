@@ -55,45 +55,28 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 
 
 ## Known Files
-### GGuiSys.pak in G2ME01 (NTSC)
-| File          | Comments      |
-|---------------|---------------|
-| 5ba5589a.FRME | Pause Menu
-| 834e8fa4.FRME | Map Screen
-| 88738d60.FRME | Morph Ball HUD (Exactly the same as in G2MP01 (PAL))
-| e6f37215.FRME | Helmet overlay (Exactly the same as in G2MP01 (PAL))
-| eef43aa1.FRME | Combat Visor, Dark Visor, Echo Visor
-| f7ec0850.FRME | Scan Visor
-| 82468e9f.FRME | **?** Popup/Alert Window, maybe
-| d03cf057.FRME | **?** Popup/Alert Window, maybe
-| d4540f2a.FRME | **?** Popup/Alert Window, maybe
-| d9c941c9.FRME | **?** Popup/Alert Window, maybe
-| ec2e235d.FRME | **?** Dark Visor Mask, maybe
-| 16db2ff9.FRME | **?**
-| 84f05cd4.FRME | **?**
-| 9962a6f9.FRME | **?**
-| b1ef98f1.FRME | **?**
-| ba8b6bb6.FRME | **?**
+### GGuiSys.pak
+| G2ME01 (NTSC)                     | G2ME01 (NTSC) | G2ME01 (NTSC    )                 | G2MP01 (PAL)  | Identical in both versions |
+|-----------------------------------|---------------|-----------------------------------|---------------|----------------------------|
+| **FRME_DarkVisorMask.FRME**       | ec2e235d.FRME | **FRME_DarkVisorMask.FRME**       | ec2e235d.FRME | **Yes**                    |
+| **FRME_GenericMenu_0.FRME**       | 9962a6f9.FRME | **FRME_GenericMenu_0.FRME**       | 9962a6f9.FRME | **Yes**                    |
+| **FRME_Helmet.FRME**              | e6f37215.FRME | **FRME_Helmet.FRME**              | e6f37215.FRME | **Yes**                    |
+| **FRME_HudMessage.FRME**          | d9c941c9.FRME | **FRME_HudMessage.FRME**          | d9c941c9.FRME | **Yes**                    |
+| **FRME_HudMessage2.FRME**         | d03cf057.FRME | **FRME_HudMessage2.FRME**         | d03cf057.FRME | **Yes**                    |
+| **FRME_HudMessage4.FRME**         | 82468e9f.FRME | **FRME_HudMessage4.FRME**         | 82468e9f.FRME |                            |
+| **FRME_LogBook.FRME**             | 5ba5589a.FRME | **FRME_LogBook_0.FRME**           | e0bca226.FRME |                            |
+| **FRME_MapScreen_0.FRME**         | 834e8fa4.FRME | **FRME_MapScreen_1.FRME**         | baf48d93.FRME |                            |
+| **FRME_MapScreenBackground.FRME** | ba8b6bb6.FRME | **FRME_MapScreenBackground.FRME** | ba8b6bb6.FRME | **Yes**                    |
+| **FRME_MsgScreen_0.FRME**         | d4540f2a.FRME | **FRME_MsgScreen_1.FRME**         | 977252cf.FRME |                            |
+| **FRME_QuitScreen1.FRME**         | 84f05cd4.FRME | **FRME_QuitScreen1_0.FRME**       | 96bc9b7d.FRME |                            |
+| **FRME_QuitScreen2.FRME**         | b1ef98f1.FRME | **FRME_QuitScreen2.FRME**         | b1ef98f1.FRME |                            |
+| **FRME_QuitScreen4.FRME**         | 16db2ff9.FRME | **FRME_QuitScreen4.FRME**         | 16db2ff9.FRME | **Yes**                    |
+| **FRME_SamusHud1Ball.FRME**       | 88738d60.FRME | **FRME_SamusHud1Ball.FRME**       | 88738d60.FRME | **Yes**                    |
+| **FRME_SamusHud1Combat.FRME**     | eef43aa1.FRME | **FRME_SamusHud1Combat_0.FRME**   | b5cf0c19.FRME |                            |
+| **FRME_ScanHudFlat_0.FRME**       | f7ec0850.FRME | **FRME_ScanHudFlat_1.FRME**       | d9d58fa5.FRME |                            |
 
-### GGuiSys.pak in G2MP01 (PAL)
-| File          | Comments      |
-|---------------|---------------|
-| 88738d60.FRME | Morph Ball HUD (Exactly the same as G2ME01 (NTSC))
-| b5cf0c19.FRME | Combat Visor, Dark Visor, Echo Visor
-| baf48d93.FRME | Map Screen
-| d9d58fa5.FRME | Scan Visor
-| e0bca226.FRME | Pause Menu
-| e6f37215.FRME | Helmet Overlay (Exactly the same as G2ME01 (NTSC))
-| 82468e9f.FRME | **?** Popup/Alert Window, maybe
-| 977252cf.FRME | **?** Popup/Alert Window, maybe
-| d03cf057.FRME | **?** Popup/Alert Window, maybe
-| d9c941c9.FRME | **?** Popup/Alert Window, maybe
-| ec2e235d.FRME | **?** Dark Visor Mask, maybe
-| 16db2ff9.FRME | **?**
-| 96bc9b7d.FRME | **?**
-| 9962a6f9.FRME | **?**
-| b1ef98f1.FRME | **?**
-| ba8b6bb6.FRME | **?**
+
+
 
 ### Standard.ntwk (Tweaks) in G2ME01 (NTSC)
 * **TweakGui: Misc: Unknown** (BallViewportYReduction)  
