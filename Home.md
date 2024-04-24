@@ -93,6 +93,13 @@ You can use a tool to rebuild/edit the ISO with your new PAK, such as [NODTool](
 | b1ef98f1.FRME | **?**
 | ba8b6bb6.FRME | **?**
 
+### Standard.ntwk (Tweaks) in G2ME01 (NTSC)
+* **TweakGui: Misc: Unknown** (BallViewportYReduction)  
+  ![image](https://github.com/Nystrata/EchoesWidescreenHUD/assets/15365192/3a9720e6-e9a7-45ae-bf6a-a37c527ba21b)
+
+  
+
+
 > [!TIP]
 > To search for files, I tend to extract the PAK and then search through them with `grep`.  
 > For example, to search for the FRME likely related to Morph Ball, I'd run `grep -r bomb` and it shows me 88738d60.FRME  
