@@ -1,4 +1,8 @@
 
+For main instructions, see 
+https://github.com/Nystrata/EchoesWidescreenHUD/blob/main/README.md
+
+This page is just for optional extra details
 
 ## Patching the game for not Windows
 * **For Not Windows**
