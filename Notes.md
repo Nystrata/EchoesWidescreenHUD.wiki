@@ -85,6 +85,7 @@ You can use Dolphin or a tool (such as [NODTool](https://github.com/AxioDL/nod/)
 
 ### Standard.ntwk (Tweaks) in G2ME01 (NTSC)
 * **TweakGui: Misc: Unknown** (BallViewportYReduction)  
+  Set this to 0 to remove viewport black bars in Morph Ball mode
   * In a hex editor,
     4 byte float at 0x05F6  
     ![image](https://github.com/Nystrata/EchoesWidescreenHUD/assets/15365192/027a5477-4590-40c9-a231-64e181bbb8b7)  
