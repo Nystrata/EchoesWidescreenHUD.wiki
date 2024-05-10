@@ -8,7 +8,7 @@
   * Rebuild the ISO (Or start the game directly from extracted files if using Dolphin (File -> Open, browse for sys/main.dol))
 
 ## Widescreen for Dolphin: Gecko Code Method 
-  (NTSC version only)
+  (NTSC version only)  
   In Dolphin, choose Force 16:9 for the Aspect Ratio (Options -> Graphics Settings -> General -> Aspect Ratio)   
   Right-click the Metroid Prime 2: Echoes in the game list, click Properties, and apply the code to the Gecko Codes tab.  
   
