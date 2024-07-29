@@ -1,13 +1,13 @@
-
-For main instructions, see 
-https://github.com/Nystrata/EchoesWidescreenHUD/blob/main/README.md
-
-This page is just for optional extra details
+This page is for optional extra details.  
+For main instructions, see https://github.com/Nystrata/EchoesWidescreenHUD/blob/main/README.md
 
 ## Patching the game for not Windows
 * **For Not Windows**
   * Extract the game files (You can use [NODTool](https://github.com/AxioDL/nod), Dolphin, or any app that can extract the full game filesystem and rebuild it.)
-  * Use a vcdiff xdelta3 patcher to patch files/GGuiSys.pak and Standard.ntwk in the game files with this mod's vcdiff/GGuiSys.pak.vcdiff and Standard.ntwk.vcdiff files
+  * Use a vcdiff xdelta3 patcher to patch GGuiSys.pak and Standard.ntwk in the game files with this mod's vdiff files: 
+    * `vcdiff/GGuiSys.pak.vcdiff` patches `files/GGuiSys.pak`
+    * `vcdiff/Standard.ntwk.vcdiff` patches `files/Standard.ntwk`
+
   * Replace the original game's GGuiSys.pak and Standard.ntwk with the newly patched files
   * Rebuild the ISO (Or start the game directly from extracted files if using Dolphin (File -> Open, browse for sys/main.dol))
 
