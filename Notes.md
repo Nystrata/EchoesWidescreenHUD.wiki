@@ -92,3 +92,10 @@ You can use Dolphin or a tool (such as [NODTool](https://github.com/AxioDL/nod/)
     Tools > Edit Tweaks > TweakGui Tab > Misc   
     ![image](https://github.com/Nystrata/EchoesWidescreenHUD/assets/15365192/3a9720e6-e9a7-45ae-bf6a-a37c527ba21b)  
   * Set this to 0 to remove viewport black bars in Morph Ball mode
+
+
+```yml
+            <Element Type="Float" ID="0xEEB7839B">
+                <DefaultValue>0.2</DefaultValue>
+            </Element>
+```
