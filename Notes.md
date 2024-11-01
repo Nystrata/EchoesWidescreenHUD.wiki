@@ -18,6 +18,11 @@ FRME files sets the layouts of GUI elements, such as visor widgets and some menu
   - A Hex editor 
 
 ## Extracting FRME from PAK
+
+> [!NOTE]
+> This will probably easier if you use PrimeWorldEditor to extract the game.
+> My method involves using PakTool, so I'm dealing with asset IDs rather than decoded names.
+
 The following instructions are for Windows. If you're using macOS or a Linux OS, you already know what you signed up for.
 
 - Use Dolphin to copy GGuiSys.pak from the game's file system into an empty folder.  
