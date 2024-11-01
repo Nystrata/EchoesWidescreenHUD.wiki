@@ -85,7 +85,9 @@ You can use Dolphin or a tool (such as [NODTool](https://github.com/AxioDL/nod/)
 
 **\*** indicates difference in PWE named files between region versions.
 > [!NOTE]  
-> `FRME_SamusHud1Combat.FRME` and `FRME_SamusHud1Combat_0.FRME` have data for Combat Visor, Dark Visor, and Echo Visor.
+> `FRME_SamusHud1Combat.FRME` and `FRME_SamusHud1Combat_0.FRME` have data for Combat Visor, Dark Visor, and Echo Visor.  
+>   
+> `RME_QuitScreen2.FRME` are *not* identical despite having the same ID. The PAL version of this contains a widget that is vertically stretched compared to the NTSC-U version.
 
 
 
