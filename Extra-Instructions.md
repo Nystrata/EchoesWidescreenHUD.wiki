@@ -13,8 +13,10 @@ For main instructions, see https://github.com/Nystrata/EchoesWidescreenHUD/blob/
 
 ## Widescreen for Dolphin: Widescreen Hack Method   
 
-> [!NOTE]
-> This method may be more prone to crashing as the VR Culling Fix codes this uses disables frustum culling entirely - which may render more objects than the game can handle and cause a crash.
+> [!WARNING]
+> This method may be more prone to crashing.  
+> The VR Culling code in this method may cause the game to render more objects than the game can handle.  
+> It's only suggested to use this method if you want to play on a wider non-16:9 screen or window. Otherwise, it is recommended to use the [Gecko Code Method](https://github.com/Nystrata/EchoesWidescreenHUD?tab=readme-ov-file#gecko-code-method) instead.
 
 In Dolphin, 
 1. Choose Force 16:9 or Stretch for the Aspect Ratio  
@@ -53,10 +55,11 @@ $VR Culling Fix (for PAL)
 04302910 4E800020
 ```
 
-To fix the game flickering between normal and stretched view, edit the game INI to add  
+To fix the game flickering between normal and stretched view, edit the game INI to add the following setting.  
+(To edit game INI settings, right click Metroid Prime 2: Echoes in the game list -> Properties -> Game Config tab -> Editor  
+There, you can add the setting to the User Config section)
 ```
 [Video_Settings]
 SuggestedAspectRatio = 2
 ```
-(To edit game INI settings, right click Metroid Prime 2: Echoes in the game list -> Properties -> Game Config tab -> Editor  
-There, you can add the setting to the User Config section)  
+This affects the official releases of Dolphin Emulator. This fix is not needed for PrimeHack.
