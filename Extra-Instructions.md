@@ -11,23 +11,52 @@ For main instructions, see https://github.com/Nystrata/EchoesWidescreenHUD/blob/
   * Replace the original game's GGuiSys.pak and Standard.ntwk with the newly patched files
   * Rebuild the ISO (Or start the game directly from extracted files if using Dolphin (File -> Open, browse for sys/main.dol))
 
-## Widescreen for Dolphin: Gecko Code Method 
-  (NTSC version only)  
-  In Dolphin, choose Force 16:9 for the Aspect Ratio (Options -> Graphics Settings -> General -> Aspect Ratio)   
-  Right-click the Metroid Prime 2: Echoes in the game list, click Properties, and apply the code to the Gecko Codes tab.  
-  
-  This widescreen code is for the NTSC copy of the game:  
-  (Taken from [Dolphin Emulator Wiki](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime_2:_Echoes_(GC)#16:9_Aspect_Ratio_Fix))
-  ```
-  $16:9 Widescreen [gamemasterplc] (NTSC Only)
-  C230256C 00000002
-  3DC04000 91C20000
-  C3420000 00000000
-  C236D684 00000004
-  3DC03FAA 61CEAAAB
-  91C20000 C2620000
-  ED330272 ED6A4824
-  60000000 00000000
-  ```  
-  **Make sure Widescreen Hack is *disabled* in Dolphin when using this code!**  
-  To disable Widescreen Hack, go to Options -> Graphics Settings -> Enhancements -> Uncheck Widescreen Hack
+## Widescreen for Dolphin: Widescreen Hack Method   
+
+> [!NOTE]
+> This method may be more prone to crashing as the VR Culling Fix codes this uses disables frustum culling entirely - which may render more objects than the game can handle and cause a crash.
+
+In Dolphin, 
+1. Choose Force 16:9 or Stretch for the Aspect Ratio  
+   (Options -> Graphics Settings -> General -> Aspect Ratio)   
+2. Enable Widescreen Hack  
+   (Options -> Graphics Settings -> Enhancements -> Check Widescreen Hack)  
+
+To fix frustum culling problems (seeing stuff pop in and out near the left/right edges of the screen), use this Gecko code:  
+(Taken from [Dolphin Emulator Wiki](https://wiki.dolphin-emu.org/index.php?title=Metroid_Prime_2:_Echoes_(GC)#VR_Culling_Fix))
+```
+$VR Culling Fix (for NTSC-U)
+04302498 38600001
+0430249C 4E800020
+04302298 38600001
+0430229C 4E800020
+043022F8 38600001
+043022FC 4E800020
+04302450 38600001
+04302454 4E800020
+04302364 38600001
+04302368 4E800020
+```
+```
+$VR Culling Fix (for PAL)
+0430290C 38600001
+04302910 4E800020
+0430270C 38600001
+04302710 4E800020
+0430276C 38600001
+04302770 4E800020
+043027D8 38600001
+043027DC 4E800020
+043028C4 38600001
+043028C8 4E800020
+0430290C 38600001
+04302910 4E800020
+```
+
+To fix the game flickering between normal and stretched view, edit the game INI to add  
+```
+[Video_Settings]
+SuggestedAspectRatio = 2
+```
+(To edit game INI settings, right click Metroid Prime 2: Echoes in the game list -> Properties -> Game Config tab -> Editor  
+There, you can add the setting to the User Config section)  
