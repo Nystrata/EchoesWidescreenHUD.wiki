@@ -55,6 +55,7 @@ $VR Culling Fix (for PAL)
 04302910 4E800020
 ```
 
+**For Dolphin versions older than [Dolphin 2503](https://dolphin-emu.org/download/release/2503/)**  
 To fix the game flickering between normal and stretched view, edit the game INI to add the following setting.  
 (To edit game INI settings, right click Metroid Prime 2: Echoes in the game list -> Properties -> Game Config tab -> Editor  
 There, you can add the setting to the User Config section)
