@@ -63,4 +63,4 @@ There, you can add the setting to the User Config section)
 [Video_Settings]
 SuggestedAspectRatio = 2
 ```
-This affects the official releases of Dolphin Emulator. This fix is not needed for PrimeHack.
+This affects the official releases of Dolphin Emulator. This fix is not needed for Dolphin 2503 or later or PrimeHack.
